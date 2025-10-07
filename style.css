@@ -1,0 +1,119 @@
+/* ======================================================================
+   styles.css - CSS CUSTOMIZADO PARA DESIGN E LAYOUT
+   ====================================================================== */
+
+body {
+    padding-top: 56px; /* Para acomodar a navbar fixa */
+}
+
+#mainNav {
+    background-color: transparent; /* Transparente no topo */
+    transition: background-color 0.3s ease;
+}
+/* Estilo ao rolar (Scrolled) */
+#mainNav.navbar-scrolled {
+    background-color: #ffffff; /* Fundo escuro após rolar */
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+#mainNav .navbar-nav .nav-item .nav-link {
+    color: #ffc107; /* Cor de destaque (warning) */
+    font-weight: 500;
+}
+#mainNav.navbar-scrolled .navbar-nav .nav-item .nav-link {
+    color: #ffc107;
+}
+#mainNav .navbar-nav .nav-item .nav-link:hover {
+    color: #b6a400 !important;
+}
+#mainNav.navbar-scrolled .navbar-nav .nav-item .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+
+/* 2. Hero Section (Masthead) */
+.masthead {
+    /* Substitua a URL da imagem! */
+    background-image: url('/imagens/pexels-ella-olsson-572949-1640774.jpg'); 
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-position: center center;
+    background-size: cover;
+    height: 40vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    /* Adiciona um overlay sutil */
+    box-shadow: inset 0 0 0 1000px rgba(0,0,0,.4); 
+}
+
+.masthead-heading {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffc107;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.masthead-subheading {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: #ffffff;
+}
+
+/* Seções Padrão */
+.page-section {
+    padding: 6rem 0;
+}
+
+/* 3. Cartões de Receita (API) */
+.meal-card {
+    border: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.meal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+.meal-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* 8. Rodapé */
+.footer {
+    background-color: #e9ecef;
+    font-size: 0.9rem;
+}
+
+.btn-social {
+    color: white;
+    background-color: #495057;
+    border-radius: 100%;
+    height: 40px;
+    width: 40px;
+    line-height: 40px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.btn-social:hover {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+
+/* Media Queries para Responsividade */
+@media (min-width: 992px) {
+    .masthead-heading {
+        font-size: 4rem;
+        line-height: 4.5rem;
+    }
+    .masthead-subheading {
+        font-size: 2.25rem;
+    }
+}
